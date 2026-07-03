@@ -129,7 +129,7 @@ def main():
     analyzer = SentimentIntensityAnalyzer()
     
     print("Memulai proses penerjemahan ke Bahasa Inggris...")
-    df['translated_text'] = df['processed_text'].apply(lambda x: translate_text(x, translator))
+    df['translated_text'] = df['full_text_clean'].apply(lambda x: translate_text(x, translator))
     
     print("Memulai proses pelabelan menggunakan VADER...")
     df['label'] = df['translated_text'].apply(lambda x: label_sentiment_vader(x, analyzer))

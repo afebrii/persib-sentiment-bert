@@ -1,0 +1,404 @@
+====================================================================================================
+                    100 SAMPEL ACAK DATASET PREPROCESSING UNTUK PENGECEKAN NOISE                    
+====================================================================================================
+
+No. 1 (Indeks Asli: 1650)
+  Tweet Asli   : Jangan lewatkan #PERSIBDAY besok @persib vs Barito Putera!   🗓 9 Mei 2025 🕖 19.00 WIB 📍 Stadion Gelora Bandung Lautan Api  Rayakan kemenangan back-to-back @persib #BersatuUntukJuara 🏆 https://t.co/L5pdRyrr4O
+  Terproses    : jangan lewatkan persibday besok lawan barito putera mei wib stadion gelora bandung lautan api rayakan kemenangan backtoback bersatuuntukjuara
+----------------------------------------------------------------------------------------------------
+No. 2 (Indeks Asli: 2456)
+  Tweet Asli   : @IndostransferFC Kata Kunci SUSTAINABLE jelas ada di klub yg diposting mindos ini. Paling Sukses secara pengelolaan dan keuangan cuman Persebaya n Persib 👍
+  Terproses    : kata kunci sustainable jelas ada di klub yang diposting mindos ini paling sukses secara pengelolaan dan keuangan cuman persebaya n persib
+----------------------------------------------------------------------------------------------------
+No. 3 (Indeks Asli: 2232)
+  Tweet Asli   : Persib Bandung akan melakoni pertandingan super penting saat melawan Malut United di Stadion Kie Raha, Ternate pada pekan ke-31 Liga 1 2024/2025 Jumat, 2 Mei 2025 besok. Jika memenangkan pertandingan nanti, Persib bisa kunci gelar juara lebih cepat. . Karena masih ada larangan https://t.co/F01MtkyEDC
+  Terproses    : persib bandung akan melakoni pertandingan super penting saat melawan malut united di stadion kie raha ternate pada pekan ke liga jumat mei besok jika memenangkan pertandingan nanti persib bisa kunci gelar juara lebih cepat karena masih ada larangan
+----------------------------------------------------------------------------------------------------
+No. 4 (Indeks Asli: 1945)
+  Tweet Asli   : @Indostransfer Ibarat persib pakai mobil inova reborn, ini dikejar dewa united pakai lamborgini. nggak tau cepat atau lambat pasti bakal kesusul, kecuali ban lamborgini ini tiba-tiba bocor/pecah.  Gas terus SIB !!
+  Terproses    : ibarat persib pakai mobil inova reborn ini dikejar dewa united pakai lamborgini nggak tau cepat atau lambat pasti bakal kesusul kecuali ban lamborgini ini tibatiba bocorpecah gas terus sib
+----------------------------------------------------------------------------------------------------
+No. 5 (Indeks Asli: 309)
+  Tweet Asli   : Tiga poin dari GBLA 💙  #PERSIBDAY #WeArePERSIB #GBLAKembaliBergelora https://t.co/yIVeZWUNjH
+  Terproses    : tiga poin dari gbla persibday wearepersib gblakembalibergelora
+----------------------------------------------------------------------------------------------------
+No. 6 (Indeks Asli: 2341)
+  Tweet Asli   : @Indostransfer Persebaya draw Persija kalah Persib: https://t.co/Mptrqspk92
+  Terproses    : persebaya draw persija kalah persib
+----------------------------------------------------------------------------------------------------
+No. 7 (Indeks Asli: 1666)
+  Tweet Asli   : 🏆 Juara: Persib Bandung 4️⃣ BESAR: Persib Bandung, Borneo FC, Persebaya, Arema FC 3️⃣ BAWAH: Semen Padang, Malut,  Persija 🐎 Kuda Hitam: Dewa United ⚽️ Topskorer: David da silva 🌟 MVP: Ciro Alves ⭐️ YMVP: -
+  Terproses    : juara persib bandung besar persib bandung borneo fc persebaya arema fc bawah semen padang malut persija kuda hitam dewa united topskorer david da silva mvp ciro alves ymvp
+----------------------------------------------------------------------------------------------------
+No. 8 (Indeks Asli: 1681)
+  Tweet Asli   : Jadwal BRI Liga 1 2024/2025 Pekan ke-3 Bertabur Big Match! Persib Vs Arema FC, Borneo Tantang Bali   https://t.co/4elnPMhK5K lewat @tribunnews
+  Terproses    : jadwal bri liga pekan ke bertabur big match persib lawan arema fc borneo tantang bali lewat
+----------------------------------------------------------------------------------------------------
+No. 9 (Indeks Asli: 1187)
+  Tweet Asli   : Boom! Tyronne del Pino with a supreme header!  Arema 0-1 Persib https://t.co/H8txiiKjzW
+  Terproses    : boom tyronne del pino with a supreme header arema persib
+----------------------------------------------------------------------------------------------------
+No. 10 (Indeks Asli: 325)
+  Tweet Asli   : Kemenangan ke-8 #PERSIB dan masih melanjutkan tren positif di GBLA👊💙  #PERSIBDAY #WeArePERSIB https://t.co/Fi4083amoN
+  Terproses    : kemenangan ke persib dan masih melanjutkan tren positif di gbla persibday wearepersib
+----------------------------------------------------------------------------------------------------
+No. 11 (Indeks Asli: 1647)
+  Tweet Asli   : @IndostransferFC nanti persib vs Barito gini juga ga dos? https://t.co/rfsqKo0Hx3
+  Terproses    : nanti persib lawan barito gini juga tidak dos
+----------------------------------------------------------------------------------------------------
+No. 12 (Indeks Asli: 2820)
+  Tweet Asli   : persib persita nih sama sama capek, jadwalnya padat, tp masih bisa menyuguhkan permainan seru gini sih keren
+  Terproses    : persib persita nih sama sama capek jadwalnya padat tapi masih bisa menyuguhkan permainan seru gini sih keren
+----------------------------------------------------------------------------------------------------
+No. 13 (Indeks Asli: 3175)
+  Tweet Asli   : Jadwal Liga 1 Persib Tantang PSM Makassar, Bojan Hodak Balum Bisa Pastikan David Da Silva Main  https://t.co/39egNlhEYR via @tribunmedan
+  Terproses    : jadwal liga persib tantang psm makassar bojan hodak balum bisa pastikan david da silva main via
+----------------------------------------------------------------------------------------------------
+No. 14 (Indeks Asli: 787)
+  Tweet Asli   : Big Match tersaji di Liga 1 sore ini 🔥🔥🔥🔥  Persija Jakarta akan menghadapi Persib Bandung di Stadion Patriot. Makin seru karena kedua tim berada di papan atas klasemen sementara.  Diliat dari pertemuan 5 laga terakhir, Maung Bandung lebih unggul dengan 3 kemenangan berbanding https://t.co/yRLb1Hd6je
+  Terproses    : big match tersaji di liga sore ini persija jakarta akan menghadapi persib bandung di stadion patriot makin seru karena kedua tim berada di papan atas klasemen sementara diliat dari pertemuan laga terakhir maung bandung lebih unggul dengan kemenangan berbanding
+----------------------------------------------------------------------------------------------------
+No. 15 (Indeks Asli: 557)
+  Tweet Asli   : Ciro Alves menerima penghargaan sebagai Best Footballer Liga 1 edisi Agustus 2024 dari APPI. Penghargaan ini diterima Ciro sebelum pertandingan #PERSIB mengandaskan Persija kemarin sore.   Congrats Ciro Alves 👏  #WeArePERSIB https://t.co/VU8XlVcKyC
+  Terproses    : ciro alves menerima penghargaan sebagai best footballer liga edisi agustus dari appi penghargaan ini diterima ciro sebelum pertandingan persib mengandaskan persija kemarin sore congrats ciro alves wearepersib
+----------------------------------------------------------------------------------------------------
+No. 16 (Indeks Asli: 755)
+  Tweet Asli   : FULL TIME: Persib 1-0 PSM Makassar, Maung Bandung Kokoh di Puncak Klasemen https://t.co/KGdAWvlYGf
+  Terproses    : full time persib psm makassar maung bandung kokoh di puncak klasemen
+----------------------------------------------------------------------------------------------------
+No. 17 (Indeks Asli: 942)
+  Tweet Asli   : 1919 mah BIVB lain Persib. Itu sudah.   Ieu rekonstruksi hasil pembacaan saya ti buku na Kang Atep Kurnia (2022) jeung Abah Anggalarang (2024). Kedua na pake rujukan sumber primer berupa koran sezaman. Iya BIVB cikal bakal Persib, tp bkn sama dgn Persib. https://t.co/ED8HoiZkNq
+  Terproses    : mah bivb lain persib itu sudah ieu rekonstruksi hasil pembacaan saya ti buku na kang atep kurnia jeung abah anggalarang kedua na pake rujukan sumber primer berupa koran sezaman iya bivb cikal bakal persib tapi bkn sama dengan persib
+----------------------------------------------------------------------------------------------------
+No. 18 (Indeks Asli: 1459)
+  Tweet Asli   : Persebaya Surabaya, Persija Jakarta, dan Dewa United tak realistis jika masih mengincar puncak klasemen yang diduduki Persib Bandung.  Persib Bandung tampak sudah menjadi "juara terpilih" dan tinggal menunggu penobatan sebagai kampiun https://t.co/ZYTJDznVWs
+  Terproses    : persebaya surabaya persija jakarta dan dewa united tak realistis jika masih mengincar puncak klasemen yang diduduki persib bandung persib bandung tampak sudah menjadi juara terpilih dan tinggal menunggu penobatan sebagai kampiun
+----------------------------------------------------------------------------------------------------
+No. 19 (Indeks Asli: 3333)
+  Tweet Asli   : 𝙉𝙚𝙭𝙩 𝘽𝙖𝙩𝙩𝙡𝙚  🤝𝙋𝙚𝙧𝙨𝙞𝙗 𝘽𝙖𝙣𝙙𝙪𝙣𝙜 𝙫𝙨 𝙋𝙎𝙎 𝙎𝙡𝙚𝙢𝙖𝙣 🗓️𝙎𝙖𝙗𝙩𝙪-𝙈𝙞𝙣𝙜𝙜𝙪, 11-12 𝙅𝙖𝙣𝙪𝙖𝙧𝙞 𝟮𝟬𝟮𝟱 🏟️𝙎𝙩𝙙. 𝙎𝙞𝙡𝙞𝙬𝙖𝙣𝙜𝙞, 𝘽𝙖𝙣𝙙𝙪𝙣𝙜  𝐋𝐞𝐭'𝐬 𝐬𝐡𝐨𝐰 𝐰𝐡𝐚𝐭 𝐰𝐞'𝐫𝐞 𝐜𝐚𝐩𝐚𝐛𝐥𝐞 𝐨𝐟 💚  #PSS #PSSDevelopment #EliteProAcademy https://t.co/M1nowz7okM
+  Terproses    : pss pssdevelopment eliteproacademy
+----------------------------------------------------------------------------------------------------
+No. 20 (Indeks Asli: 2560)
+  Tweet Asli   : 𝐌𝐀𝐓𝐂𝐇𝐃𝐀𝐘 𝟗 !  Full Time : Persik Kediri 0-2 Persib Bandung  𝑪𝒐𝒎𝒆 𝑶𝒏 𝑺𝒂𝒓𝒅𝒖𝒍𝒂 𝑺𝒆𝒕𝒂 !  #Djajati #PersikKediri #KlubnyaKitaSemua https://t.co/vdGtYsy6oJ
+  Terproses    : full time persik kediri persib bandung djajati persikkediri klubnyakitasemua
+----------------------------------------------------------------------------------------------------
+No. 21 (Indeks Asli: 184)
+  Tweet Asli   : alhamdulillah barudak nu di tewak ges bebas!!!🙏🏻 #BOBOTOH
+  Terproses    : alhamdulillah barudak nu di tewak ges bebas bobotoh
+----------------------------------------------------------------------------------------------------
+No. 22 (Indeks Asli: 1971)
+  Tweet Asli   : Update Klasemen Liga 1 2024/2025: Persebaya Tempel Ketat Papan Atas Bersama Dewa United, Persib Masih Kukuh di Puncak  https://t.co/Ic47WWOdes
+  Terproses    : update klasemen liga persebaya tempel ketat papan atas bersama dewa united persib masih kukuh di puncak
+----------------------------------------------------------------------------------------------------
+No. 23 (Indeks Asli: 314)
+  Tweet Asli   : Unggul sementara di babak pertama.  Selesaikan di 45 menit selanjutnya #PERSIB ✊🔥  #PERSIBDAY #WeArePERSIB https://t.co/YlwrYGYybV
+  Terproses    : unggul sementara di babak pertama selesaikan di menit selanjutnya persib persibday wearepersib
+----------------------------------------------------------------------------------------------------
+No. 24 (Indeks Asli: 1501)
+  Tweet Asli   : Tifo supporter Malut United di Stadion Gelora Kie Raha saat laga lawan Persib Bandung kemarin. @malutunitedfc https://t.co/tKctqISreD
+  Terproses    : tifo supporter malut united di stadion gelora kie raha saat laga lawan persib bandung kemarin
+----------------------------------------------------------------------------------------------------
+No. 25 (Indeks Asli: 1094)
+  Tweet Asli   : Diimbangi Arema FC, Pelatih Persib: Kami Kecewa https://t.co/TrTI66oztQ
+  Terproses    : diimbangi arema fc pelatih persib kami kecewa
+----------------------------------------------------------------------------------------------------
+No. 26 (Indeks Asli: 1336)
+  Tweet Asli   : @Indostransfer Bisa sapu bersih 6 poin itu Dewa United kalo dari track record 2 lawan itu awarness buat Persib. Jika ada Championship series ngeri sih  Mungkin tersendat lawan Bali United. Nah menarik ini Bali United nya teco kalo lawan yg lagi gacor malah bagus pressing depan mereka wkwk.
+  Terproses    : bisa sapu bersih poin itu dewa united kalau dari track record lawan itu awarness buat persib jika ada championship series ngeri sih mungkin tersendat lawan bali united nah menarik ini bali united nya teco kalau lawan yang lagi gacor malah bagus pressing depan mereka wkwk
+----------------------------------------------------------------------------------------------------
+No. 27 (Indeks Asli: 693)
+  Tweet Asli   : detikers! Selama menukangi Indonesia, Shin Tae-yong telah memanggil banyak nama, termasuk dari Persib Bandung.   Sederet bintang Maung Bandung sempat menjadi andalan Shin Tae-yong untuk memperkuat Skuad Garuda. 💙⚽⁣  Siapa saja mereka? Simak di sini👇 https://t.co/TthYDZn6Ol
+  Terproses    : detikers selama menukangi indonesia shin taeyong telah memanggil banyak nama termasuk dari persib bandung sederet bintang maung bandung sempat menjadi andalan shin taeyong untuk memperkuat skuad garuda siapa saja mereka simak di sini
+----------------------------------------------------------------------------------------------------
+No. 28 (Indeks Asli: 346)
+  Tweet Asli   : Tiba di Stadion Lukas Enembe untuk membidik hasil terbaik 📷📷  #PERSIBDAY #WeArePERSIB https://t.co/VJO11bodxE
+  Terproses    : tiba di stadion lukas enembe untuk membidik hasil terbaik persibday wearepersib
+----------------------------------------------------------------------------------------------------
+No. 29 (Indeks Asli: 1614)
+  Tweet Asli   : WOW OWN GOAL BARITO 90+8' PERSIB 1-1 BARITO  😳😳😳
+  Terproses    : wow own goal barito persib barito
+----------------------------------------------------------------------------------------------------
+No. 30 (Indeks Asli: 3488)
+  Tweet Asli   : Respons Mengejutkan Beckham Putra Usai Cetak Brace di Laga Semen Padang vs Persib Bandung https://t.co/Ps9CleDBHt
+  Terproses    : respons mengejutkan beckham putra usai cetak brace di laga semen padang lawan persib bandung
+----------------------------------------------------------------------------------------------------
+No. 31 (Indeks Asli: 3187)
+  Tweet Asli   : Update Klasemen Liga 1: PSM Makassar Gagal Kalahkan PSIS, Kini Persib Berpotensi Geser PSM di Puncak  https://t.co/MyPixjCBAH via @tribunmedan
+  Terproses    : update klasemen liga psm makassar gagal kalahkan psis kini persib berpotensi geser psm di puncak via
+----------------------------------------------------------------------------------------------------
+No. 32 (Indeks Asli: 1921)
+  Tweet Asli   : Gervane Kastaneer starts on the bench for Persib Bandung as they host Dewa United.
+  Terproses    : gervane kastaneer starts on the bench for persib bandung as they host dewa united
+----------------------------------------------------------------------------------------------------
+No. 33 (Indeks Asli: 2350)
+  Tweet Asli   : Enjoy banget nonton Persebaya vs Persija, nanti ada Persib vs Borneo.
+  Terproses    : enjoy banget nonton persebaya lawan persija nanti ada persib lawan borneo
+----------------------------------------------------------------------------------------------------
+No. 34 (Indeks Asli: 889)
+  Tweet Asli   : Komentar mas @saptoharyo soal keberhasilan Persib Bandung back to back juara Liga 1 🏆🏆  Selamat, Maung Bandung 🎉🥳👏🎊🙌 https://t.co/vm8yDCQHHL
+  Terproses    : komentar mas soal keberhasilan persib bandung back to back juara liga selamat maung bandung
+----------------------------------------------------------------------------------------------------
+No. 35 (Indeks Asli: 3296)
+  Tweet Asli   : Kelasmen Liga 1 2024 2025 Terbaru usai PSS Sleman Terjerat Sanksi Komdis PSSI: Persib Bandung Kokoh   https://t.co/5Gi2batuSd lewat @tribunnews
+  Terproses    : kelasmen liga terbaru usai pss sleman terjerat sanksi komdis pssi persib bandung kokoh lewat
+----------------------------------------------------------------------------------------------------
+No. 36 (Indeks Asli: 3077)
+  Tweet Asli   : @Indostransfer Musim lalu, Persib lagi sulit menang tapi lawan PSIS menang. PSIS kena 2 redcard dan di musim Persib juara  Musim ini,Persija lagi sulit menang tapi lawan PSIS menang. PSIS kena 2 redcard dan di akhir musim? 🫣
+  Terproses    : musim lalu persib lagi sulit menang tapi lawan psis menang psis kena redcard dan di musim persib juara musim inipersija lagi sulit menang tapi lawan psis menang psis kena redcard dan di akhir musim
+----------------------------------------------------------------------------------------------------
+No. 37 (Indeks Asli: 170)
+  Tweet Asli   : bobotoh gf vs jack mania bf ( kesenjangan favorite club ) _________ a #bluesy few tweets au ; by bleurstiers https://t.co/8Y4qMULOOH
+  Terproses    : bobotoh gf lawan jack mania bf kesenjangan favorite club a bluesy few tweets au by bleurstiers
+----------------------------------------------------------------------------------------------------
+No. 38 (Indeks Asli: 179)
+  Tweet Asli   : Selamat untuk Persib Bandung 🔥  05.05.25  #Persib #Bandung #Bobotoh #Juara https://t.co/HT7gOjjsQ9
+  Terproses    : selamat untuk persib bandung persib bandung bobotoh juara
+----------------------------------------------------------------------------------------------------
+No. 39 (Indeks Asli: 612)
+  Tweet Asli   : Lah, cuma dapet kuning. Hahahaha. Duh gini kemarin ada yang protes soal wasit malah kena warning 😁   Inilah kualitas liga kebanggan kita 😁  #PERSIB #BaritoPutera
+  Terproses    : lah cuma dapet kuning hahahaha duh gini kemarin ada yang protes soal wasit malah kena warning inilah kualitas liga kebanggan kita persib baritoputera
+----------------------------------------------------------------------------------------------------
+No. 40 (Indeks Asli: 2240)
+  Tweet Asli   : #𝑴𝑳𝑻𝑫𝑨𝒀 Laskar Kie Raha are ready to fight!  𝗠𝗮𝗹𝘂𝘁 𝗨𝗻𝗶𝘁𝗲𝗱 𝘃𝘀 @persib 🏟️ Stadion Gelora Kie Raha, Ternate 🗓️ Jumat, 2 Mei 2025 🕠 19.00 WIB/21.00 WIT 📺 Live Indosiar  #BRILiga1 #MalutUnited #MLTPSB https://t.co/dWxFrrprwo
+  Terproses    : laskar kie raha are ready to fight stadion gelora kie raha ternate jumat mei wib wit live indosiar briliga malutunited mltpsb
+----------------------------------------------------------------------------------------------------
+No. 41 (Indeks Asli: 1551)
+  Tweet Asli   : Sepak mula babak pertama, Barito Putera vs Persib Bandung. #MAUNGDAY #BPvPRSB
+  Terproses    : sepak mula babak pertama barito putera lawan persib bandung maungday bpvprsb
+----------------------------------------------------------------------------------------------------
+No. 42 (Indeks Asli: 3063)
+  Tweet Asli   : Sepak mula babak pertama, Persib Bandung vs PSIS Semarang. #MAUNGDAY #PRSBVPSIS
+  Terproses    : sepak mula babak pertama persib bandung lawan psis semarang maungday prsbvpsis
+----------------------------------------------------------------------------------------------------
+No. 43 (Indeks Asli: 839)
+  Tweet Asli   : FT: Persib 1-1 Barito Putera | Possessions: 72%-28% | Shots on Target: 4-1 | Fouls: 8-12  Maung Bandung Berbagi Poin Dengan Barito Putera di GBLA  #BolacomID #bldhen #BRILiga1 #Persib #BaritoPutera https://t.co/t1vBY0Vl92
+  Terproses    : ft persib barito putera possessions shots on target fouls maung bandung berbagi poin dengan barito putera di gbla bolacomid bldhen briliga persib baritoputera
+----------------------------------------------------------------------------------------------------
+No. 44 (Indeks Asli: 2090)
+  Tweet Asli   : BRI Liga 1 2024/2025 Pekan Ke-7:  FT: Madura United vs Persib Bandung 2-2  Gol: Madura United: Lulinha '7, '61 Persib Bandung: Tyronne Del Pino '30 Adam Alis '31  Kedua tim harus puas bermain imbang.  #BRILiga1 #PekanKe7 #MaduraUnited #PersibBandung #MaduravsPersib https://t.co/ZSlxzVYpji
+  Terproses    : bri liga pekan ke ft madura united lawan persib bandung gol madura united lulinha persib bandung tyronne del pino adam alis kedua tim harus puas bermain imbang briliga pekanke maduraunited persibbandung maduravspersib
+----------------------------------------------------------------------------------------------------
+No. 45 (Indeks Asli: 2071)
+  Tweet Asli   : BRI Liga 1: David Da Silva Bisa Dimainkan Lawan Madura United, Pelatih Persib Mewanti-wanti Satu Hal Krusial https://t.co/N1eQbpUMwX
+  Terproses    : bri liga david da silva bisa dimainkan lawan madura united pelatih persib mewantiwanti satu hal krusial
+----------------------------------------------------------------------------------------------------
+No. 46 (Indeks Asli: 26)
+  Tweet Asli   : DAVID vs GOLIATH 14 : 86 ...  MENANG, ASYIKK Kalah, kagak malu  Lagian, Mosok The Jakmania Mo dipimpin Bobotoh??.. Mikir aje https://t.co/aaRHCgKaz3
+  Terproses    : david lawan goliath menang asyikk kalah kagak malu lagian mosok the jakmania mo dipimpin bobotoh mikir aje
+----------------------------------------------------------------------------------------------------
+No. 47 (Indeks Asli: 1922)
+  Tweet Asli   : Jelang Persib vs Dewa United, Bojan Hodak Minta Maung Bandung Kerja Keras Pertahankan Rekor Positif https://t.co/bTWjEmoNTh
+  Terproses    : jelang persib lawan dewa united bojan hodak minta maung bandung kerja keras pertahankan rekor positif
+----------------------------------------------------------------------------------------------------
+No. 48 (Indeks Asli: 1859)
+  Tweet Asli   : El Clasico di Depan Mata, Pelatih Persija: Fokus Hadapi Dewa United Dulu, Baru Pikirkan Persib: Pelatih Persija Jakarta, Carlos Pena menyebut ingin fokus hadapi Dewa United dahulu alih-alih memikirkan laga kontra Persib Bandung di lanjutan Liga 1 24/25. https://t.co/J2mHOlVfdv https://t.co/vqQxrUMTOP
+  Terproses    : el clasico di depan mata pelatih persija fokus hadapi dewa united dulu baru pikirkan persib pelatih persija jakarta carlos pena menyebut ingin fokus hadapi dewa united dahulu alihalih memikirkan laga kontra persib bandung di lanjutan liga
+----------------------------------------------------------------------------------------------------
+No. 49 (Indeks Asli: 680)
+  Tweet Asli   : Hasil Babak Pertama Persib Bandung vs Persija Jakarta: Dimas Drajad Cetak Gol, Maung Bandung Unggul 1-0! https://t.co/FWOcgTQolK
+  Terproses    : hasil babak pertama persib bandung lawan persija jakarta dimas drajad cetak gol maung bandung unggul
+----------------------------------------------------------------------------------------------------
+No. 50 (Indeks Asli: 32)
+  Tweet Asli   : Kang Emil @ridwankamil pulang yu biar bisa jadi bobotoh lagi, The Jak mau lewat tuh ! https://t.co/4RX9VVapIp
+  Terproses    : kang emil pulang yu biar bisa jadi bobotoh lagi the jak mau lewat tuh
+----------------------------------------------------------------------------------------------------
+No. 51 (Indeks Asli: 70)
+  Tweet Asli   : Kalau memang terbukti kami salah, kami siap berbenah.  Kami berharap kalian juga berbenah. Kenapa masih banyak bobotoh yang hadir? Apa upaya dari viking untuk mencegah hal itu? Atau mungkin yang hadir bukan viking tapi kelompok lain?  Semoga jadi bahan renungan rekan-rekan disana
+  Terproses    : kalau memang terbukti kami salah kami siap berbenah kami berharap kalian juga berbenah kenapa masih banyak bobotoh yang hadir apa upaya dari viking untuk mencegah hal itu atau mungkin yang hadir bukan viking tapi kelompok lain semoga jadi bahan renungan rekanrekan disana
+----------------------------------------------------------------------------------------------------
+No. 52 (Indeks Asli: 322)
+  Tweet Asli   : Belum tercipta gol di babak pertama.  Selesaikan babak kedua dengan sempurna! Let’s go #PERSIB 🔵⚔️  #PERSIBDAY #WeArePERSIB https://t.co/NQPa1JzZWs
+  Terproses    : belum tercipta gol di babak pertama selesaikan babak kedua dengan sempurna lets go persib persibday wearepersib
+----------------------------------------------------------------------------------------------------
+No. 53 (Indeks Asli: 2787)
+  Tweet Asli   : @dhryd00 @IndostransferFC persib siap mengantarkan persis ke liga pegadaian.
+  Terproses    : persib siap mengantarkan persis ke liga pegadaian
+----------------------------------------------------------------------------------------------------
+No. 54 (Indeks Asli: 3257)
+  Tweet Asli   : kamu malming ngapain? @M_MikaelaJKT48   kalo aku nonton Persib vs PSM #ewako   #MalamMingguMika https://t.co/sgog6Q4L1K
+  Terproses    : kamu malming ngapain kalau aku nonton persib lawan psm ewako malamminggumika
+----------------------------------------------------------------------------------------------------
+No. 55 (Indeks Asli: 1071)
+  Tweet Asli   : kuliah di bandung selain hrus merhatikan jadwal dosen harus merhatikan jadwal persib
+  Terproses    : kuliah di bandung selain hrus merhatikan jadwal dosen harus merhatikan jadwal persib
+----------------------------------------------------------------------------------------------------
+No. 56 (Indeks Asli: 51)
+  Tweet Asli   : Hatur nuhun Bobotoh atas doa dan gemuruh dukungan yang luar biasa pada pertandingan kemarin malam. Kemenangan ini untuk kita semua. Mari terus kawal perjuangan #PERSIB hingga akhir💙🤟  Sampai bertemu di laga kandang selanjutnya, 22 Februari di GBLA 🤝  #WeArePERSIB https://t.co/7Rx5XN9FvM
+  Terproses    : hatur nuhun bobotoh atas doa dan gemuruh dukungan yang luar biasa pada pertandingan kemarin malam kemenangan ini untuk kita semua mari terus kawal perjuangan persib hingga akhir sampai bertemu di laga kandang selanjutnya februari di gbla wearepersib
+----------------------------------------------------------------------------------------------------
+No. 57 (Indeks Asli: 1420)
+  Tweet Asli   : FT: Persib Bandung 0-2 Dewa United |   Dewa United Beri Kekalahan Perdana Persib Musim Ini Di Stadion Gelora Bandung Lautan Api  Persib kalah Persebaya Kalah Persija punya kans menempel dua tim tersebut, asal menang lawan Persita https://t.co/j2SLAk8iGA
+  Terproses    : ft persib bandung dewa united dewa united beri kekalahan perdana persib musim ini di stadion gelora bandung lautan api persib kalah persebaya kalah persija punya kans menempel dua tim tersebut asal menang lawan persita
+----------------------------------------------------------------------------------------------------
+No. 58 (Indeks Asli: 430)
+  Tweet Asli   : Together We Are Strong!💪🏼🫶🏻💙 #persibday https://t.co/6Nkdrv3RAV
+  Terproses    : together we are strong persibday
+----------------------------------------------------------------------------------------------------
+No. 59 (Indeks Asli: 2484)
+  Tweet Asli   : Persib ga bisa naik lagi Persija hanya bisa naik 1 tingkat PERSEBAYA bisa MELOMPAT 2 tingkat nek gelem 🤣  sontrek: Melompat Lebih Tinggi
+  Terproses    : persib tidak bisa naik lagi persija hanya bisa naik tingkat persebaya bisa melompat tingkat nek gelem sontrek melompat lebih tinggi
+----------------------------------------------------------------------------------------------------
+No. 60 (Indeks Asli: 1717)
+  Tweet Asli   : Tebak skor Persib vs Borneo FC detikers!   Ceuk wargi Bandung sabaraha-sabaraha?   Creator : Jadid/detikJabar  #detikjabar #persib #borneofc #persibday https://t.co/k78hkfTwtn
+  Terproses    : tebak skor persib lawan borneo fc detikers ceuk wargi bandung sabarahasabaraha creator jadiddetikjabar detikjabar persib borneofc persibday
+----------------------------------------------------------------------------------------------------
+No. 61 (Indeks Asli: 3109)
+  Tweet Asli   : Penyelamatan yang baik, Kuipers!   PSIS Semarang vs Persib #PERSIBDAY https://t.co/fHflBm2CVl
+  Terproses    : penyelamatan yang baik kuipers psis semarang lawan persib persibday
+----------------------------------------------------------------------------------------------------
+No. 62 (Indeks Asli: 1080)
+  Tweet Asli   : STARTING XI PERSIB DI SISA PERTANDINGAN LIGA:  99. SHEVA SANGGASI (SLOT U23)  12.HENHEN  5. KAKANG 6. ROBI DARWIS 56. REZALDI (BAE CEDERA GE PAENKEUN WEH)  88. AHMAD AGUNG 71. ADZIKRY 37. FERDIANSYAH  96. RYAN KURNIA (C) 8. GERVANE 73. ZULKIFLI RANCAEKEK  Juara bebas bozz 😂😂
+  Terproses    : starting xi persib di sisa pertandingan liga sheva sanggasi slot u henhen kakang robi darwis rezaldi bae cedera ge paenkeun weh ahmad agung adzikry ferdiansyah ryan kurnia c gervane zulkifli rancaekek juara bebas bozz
+----------------------------------------------------------------------------------------------------
+No. 63 (Indeks Asli: 554)
+  Tweet Asli   : 1️⃣1️⃣ pertama #PERSIB di laga pembuka Liga 1 2024/2025. Mailson Lima, Gustavo Franca, dan Dimas Drajad akan bermain sejak menit awal pertandingan.   Filtered by Pria Punya Selera.  #WeArePERSIB https://t.co/TDh8kYvYMN
+  Terproses    : pertama persib di laga pembuka liga mailson lima gustavo franca dan dimas drajad akan bermain sejak menit awal pertandingan filtered by pria punya selera wearepersib
+----------------------------------------------------------------------------------------------------
+No. 64 (Indeks Asli: 144)
+  Tweet Asli   : Tim Tersubur Kedua ✔️ Tim Paling Sedikit Kebobolan ✔️ Pemuncak Klasemen ✔️ Menjelang Back To Back ✔️ Terima Kasih Tuhan, Kami Terlahir Sebagai Bobotoh!
+  Terproses    : tim tersubur kedua tim paling sedikit kebobolan pemuncak klasemen menjelang back to back terima kasih tuhan kami terlahir sebagai bobotoh
+----------------------------------------------------------------------------------------------------
+No. 65 (Indeks Asli: 1822)
+  Tweet Asli   : #BahasLiga1  MATCHDAY 2 #BRILiga1  🕐19.00 WIB 🏟️Kapten I Wayan Dipta, Gianyar DEWA UNITED FC 2-2 PERSIB Bandung #DWUPSB  Dua kali tertinggal, dua kali juga menyamakan kedudukan. Dewa United paksa Maung Bandung pulang dengan 1 angka dari Bali. https://t.co/JAtl22nTb1
+  Terproses    : bahasliga matchday briliga wib kapten i wayan dipta gianyar dewa united fc persib bandung dwupsb dua kali tertinggal dua kali juga menyamakan kedudukan dewa united paksa maung bandung pulang dengan angka dari bali
+----------------------------------------------------------------------------------------------------
+No. 66 (Indeks Asli: 3123)
+  Tweet Asli   : FULL TIME!  9 poin adalah jarak terbaru dari ouncak dengan pos kedua! Thanks to 10 pemain Persib, menang 1-0 dari PSIS 💪💪💪  #BandungFootball #BFCOM https://t.co/dGH70zlLIe
+  Terproses    : full time poin adalah jarak terbaru dari ouncak dengan pos kedua thanks to pemain persib menang dari psis bandungfootball bfcom
+----------------------------------------------------------------------------------------------------
+No. 67 (Indeks Asli: 196)
+  Tweet Asli   : Lagu kami biru kembali dinyanyikan usai pertandingan Persib Bandung melawan PSBS Biak dalam laga pembuka Liga 1 2024/2025.  Seluruh penonton dari berbagai tribun ikut bernyanyi bersama.  video: dedymull/PRMN #persib #bobotoh #bandung #PSBS #PRMN https://t.co/dtq45Z0RwQ
+  Terproses    : lagu kami biru kembali dinyanyikan usai pertandingan persib bandung melawan psbs biak dalam laga pembuka liga seluruh penonton dari berbagai tribun ikut bernyanyi bersama video dedymullprmn persib bobotoh bandung psbs prmn
+----------------------------------------------------------------------------------------------------
+No. 68 (Indeks Asli: 1677)
+  Tweet Asli   : Adam Alis Ungkap Fakta Mengejutkan Pindah Ke Persib: Saya Juga Kaget: Kepindahannya dari Borneo FC ke Persib Bandung ini pun ternyata tak hanya mengejutkan bagi suporter tapi juga Adam Alis sendiri.  https://t.co/dPDPShoVWz https://t.co/NivUQM8zD9
+  Terproses    : adam alis ungkap fakta mengejutkan pindah ke persib saya juga kaget kepindahannya dari borneo fc ke persib bandung ini pun ternyata tak hanya mengejutkan bagi suporter tapi juga adam alis sendiri
+----------------------------------------------------------------------------------------------------
+No. 69 (Indeks Asli: 790)
+  Tweet Asli   : Klasemen Sementara Liga 1 2024-2025 Kelar Laga Persija Jakarta vs Persib Bandung: Macan Kemayoran Gagal Pepet Maung Bandung di Puncak https://t.co/oUjlTsWVp1
+  Terproses    : klasemen sementara liga kelar laga persija jakarta lawan persib bandung macan kemayoran gagal pepet maung bandung di puncak
+----------------------------------------------------------------------------------------------------
+No. 70 (Indeks Asli: 2775)
+  Tweet Asli   : Persib vs Persis ijin menyusup Yo.. https://t.co/vDFSH1CwUc
+  Terproses    : persib lawan persis ijin menyusup yo
+----------------------------------------------------------------------------------------------------
+No. 71 (Indeks Asli: 2788)
+  Tweet Asli   : @ranzaarsa @InfosuporterID Sama kaya suporter persis solo tololnya, nyerang pemain persib
+  Terproses    : sama kaya suporter persis solo tololnya nyerang pemain persib
+----------------------------------------------------------------------------------------------------
+No. 72 (Indeks Asli: 746)
+  Tweet Asli   : Seorang Bobotoh tewas saat hendak menyaksikan pertandingan Persib Bandung melawan PSS Sleman. Maung Bandung menyampaikan pesan duka cita. https://t.co/VPEs4riyIV
+  Terproses    : seorang bobotoh tewas saat hendak menyaksikan pertandingan persib bandung melawan pss sleman maung bandung menyampaikan pesan duka cita
+----------------------------------------------------------------------------------------------------
+No. 73 (Indeks Asli: 414)
+  Tweet Asli   : Fokus penuh hingga akhir laga 👊  #PERSIBDAY #WeArePERSIB https://t.co/77qkkQZMfV
+  Terproses    : fokus penuh hingga akhir laga persibday wearepersib
+----------------------------------------------------------------------------------------------------
+No. 74 (Indeks Asli: 1432)
+  Tweet Asli   : BRI Liga 1 2024/2025 Pekan Ke-17:  FT: Persis Solo vs Persib Bandung 0-1  Gol: Persib Bandung: Tyronne Del Pino '55  Persib Bandung  berhasil meraih kemenangan.  #BRILiga1 #PekanKe17 #PersisSolo #PersibBandung #PersisvsPersib #Manahan #KlasemenSementara https://t.co/btjJEdSZuM
+  Terproses    : bri liga pekan ke ft persis solo lawan persib bandung gol persib bandung tyronne del pino persib bandung berhasil meraih kemenangan briliga pekanke persissolo persibbandung persisvspersib manahan klasemensementara
+----------------------------------------------------------------------------------------------------
+No. 75 (Indeks Asli: 905)
+  Tweet Asli   : #Liga1 FT : Persib 2-0 Persija  ⚽ Dimas Drajad 38' 🟥 Klok 62' ⚽ Ryan Kurnia 83' - 🟥 Firza Andika 28'  3 poin untuk tuan rumah.. 👌🏼
+  Terproses    : liga ft persib persija dimas drajad klok ryan kurnia firza andika poin untuk tuan rumah
+----------------------------------------------------------------------------------------------------
+No. 76 (Indeks Asli: 2202)
+  Tweet Asli   : UPDATE Klasemen Persib Bandung di Liga 1 2024 Usai Kalahkan Malut United https://t.co/2ldFIgeF1A
+  Terproses    : update klasemen persib bandung di liga usai kalahkan malut united
+----------------------------------------------------------------------------------------------------
+No. 77 (Indeks Asli: 3246)
+  Tweet Asli   : Selebrasi Ciro sampe buka baju🤣  Persib vs PSM Makassar #PersibDay https://t.co/YcCm8NH9C4
+  Terproses    : selebrasi ciro sampe buka baju persib lawan psm makassar persibday
+----------------------------------------------------------------------------------------------------
+No. 78 (Indeks Asli: 2526)
+  Tweet Asli   : Kapten Persija Jakarta, Rizky Ridho, mengungkap penyebab timnya gagal menang dari Persib. Dia juga meminta maaf kepada Jakmania karena gagal menang atas Persib Bandung dalam lanjutan Liga 1, Minggu, 16 Februari 2025. . Pertandingan Persija vs Persib berakhir dengan skor 2-2. https://t.co/dn4lxGVd5w
+  Terproses    : kapten persija jakarta rizky ridho mengungkap penyebab timnya gagal menang dari persib dia juga meminta maaf kepada jakmania karena gagal menang atas persib bandung dalam lanjutan liga minggu februari pertandingan persija lawan persib berakhir dengan skor
+----------------------------------------------------------------------------------------------------
+No. 79 (Indeks Asli: 3497)
+  Tweet Asli   : CEO PT Liga Prima Indonesia Sportindo (PT LPIS) Widjajanto menegaskan pertandingan antara Persib Bandung melawan Semen Padang di Stadion Si Jalak Harupat, Soreang, Bandung, adalah laga resmi pembuka Indonesian Premier League (IPL).  Lupa hal ini kah netizen bola?
+  Terproses    : ceo pt liga prima indonesia sportindo pt lpis widjajanto menegaskan pertandingan antara persib bandung melawan semen padang di stadion si jalak harupat soreang bandung adalah laga resmi pembuka indonesian premier league ipl lupa hal ini kah netizen bola
+----------------------------------------------------------------------------------------------------
+No. 80 (Indeks Asli: 1808)
+  Tweet Asli   : @haye_tom6 @persib Pertandingan Persib vs Borneo FC belum terjadi, dijadwalkan besok, 11 April 2025. Persib punya peluang menang berdasarkan performa dan sejarah, tapi cedera pemain kunci bisa jadi faktor. Borneo kuat di kandang, jadi pertandingan diprediksi ketat. Kita tunggu hasilnya!  Persib vs
+  Terproses    : pertandingan persib lawan borneo fc belum terjadi dijadwalkan besok april persib punya peluang menang berdasarkan performa dan sejarah tapi cedera pemain kunci bisa jadi faktor borneo kuat di kandang jadi pertandingan diprediksi ketat kita tunggu hasilnya persib lawan
+----------------------------------------------------------------------------------------------------
+No. 81 (Indeks Asli: 3075)
+  Tweet Asli   : Jelang Persib Bandung vs PSIS Semarang, Gilbert Agius Tak Merasa Diuntungkan Unggul Recovery https://t.co/EK8xHNKDT9
+  Terproses    : jelang persib bandung lawan psis semarang gilbert agius tak merasa diuntungkan unggul recovery
+----------------------------------------------------------------------------------------------------
+No. 82 (Indeks Asli: 3034)
+  Tweet Asli   : HT : Persib 2 - 1 Psis  Komentar?  Btw, Del pino di sayap kanan di Inverted Winger mah enakeun.. asup ka tengah siga Cole Palmerrr 🥶
+  Terproses    : ht persib psis komentar btw del pino di sayap kanan di inverted winger mah enakeun asup ka tengah siga cole palmerrr
+----------------------------------------------------------------------------------------------------
+No. 83 (Indeks Asli: 3277)
+  Tweet Asli   : Menegangkan sepanjang laga, mulai dari bench pemain hingga ekspresi gregetan Bojan Hodak dari tribun VIP mewarnai kemenangan #PERSIB atas PSM Makassar.  Bench Reaction sudah dapat disaksikan di https://t.co/wc9amXucFn 🎬  #WeArePERSIB #SatuPERSIBBerjutaCerita https://t.co/EXPkQI623b
+  Terproses    : menegangkan sepanjang laga mulai dari bench pemain hingga ekspresi gregetan bojan hodak dari tribun vip mewarnai kemenangan persib atas psm makassar bench reaction sudah dapat disaksikan di wearepersib satupersibberjutacerita
+----------------------------------------------------------------------------------------------------
+No. 84 (Indeks Asli: 3324)
+  Tweet Asli   : @Aziikun1 @BarisanHitam Lah kocak? Lu tolol apa gimana? Awal mulai org" lu tuuu jadi tamu ga sopan,, pdhl pihak solo bodo amat soal pertandingan Persib sama pss,, tapi pihak lu buat onar di solo!!!yg perlu di pertanyakan itu anda? Sehat aa🥺
+  Terproses    : lah kocak lu tolol apa gimana awal mulai org lu tuuu jadi tamu tidak sopan pdhl pihak solo bodo amat soal pertandingan persib sama pss tapi pihak lu buat onar di soloyg perlu di pertanyakan itu anda sehat aa
+----------------------------------------------------------------------------------------------------
+No. 85 (Indeks Asli: 2995)
+  Tweet Asli   : Pertandingan antara Persib Bandung melawan PSBS Biak dalam laga putaran kedua BRI Liga 1 2024/2025 di Stadion Lukas Enembe, Jayapura pada Sabtu (11/1/2025) berakhir dengan skor 1-1.  Meskipun hasil akhir imbang, Persib tetap bertahan memimpin puncak klasemen.   Tetap semangat Sib https://t.co/RaaNsYcRWS
+  Terproses    : pertandingan antara persib bandung melawan psbs biak dalam laga putaran kedua bri liga di stadion lukas enembe jayapura pada sabtu berakhir dengan skor meskipun hasil akhir imbang persib tetap bertahan memimpin puncak klasemen tetap semangat sib
+----------------------------------------------------------------------------------------------------
+No. 86 (Indeks Asli: 2720)
+  Tweet Asli   : Persib vs Persis https://t.co/xr2V8ovyyf
+  Terproses    : persib lawan persis
+----------------------------------------------------------------------------------------------------
+No. 87 (Indeks Asli: 1052)
+  Tweet Asli   : 📌 Bandung, Indonesia   Northern Wall, Persib Bandung https://t.co/EBpvoGCxNL
+  Terproses    : bandung indonesia northern wall persib bandung
+----------------------------------------------------------------------------------------------------
+No. 88 (Indeks Asli: 2844)
+  Tweet Asli   : Wilujeng wayah kieu Bobotoh. Malam ini Persib dan Persita akan melakoni pertemuan mereka ke 33 di liga resmi, sejak 1994/95.   #MAUNGDAY #PRSBvPRST
+  Terproses    : wilujeng wayah kieu bobotoh malam ini persib dan persita akan melakoni pertemuan mereka ke di liga resmi sejak maungday prsbvprst
+----------------------------------------------------------------------------------------------------
+No. 89 (Indeks Asli: 270)
+  Tweet Asli   : Belum ada gol di babak pertama.  #PERSIBDAY #WeArePERSIB https://t.co/qU92R5jhqQ
+  Terproses    : belum ada gol di babak pertama persibday wearepersib
+----------------------------------------------------------------------------------------------------
+No. 90 (Indeks Asli: 139)
+  Tweet Asli   : Lihat replies Bobotoh di twit ini..  Coba pendukung tim lain~~  *pdhl abi apal admin na bobotoh oge🤭
+  Terproses    : lihat replies bobotoh di twit ini coba pendukung tim lain pdhl abi apal admin na bobotoh oge
+----------------------------------------------------------------------------------------------------
+No. 91 (Indeks Asli: 2008)
+  Tweet Asli   : Semua suporter Persib Bandung pasti sedang memantau laga Barito Putera melawan Dewa United saat ini 👀  Karena jika Dewa United raih hasil imbang apalagi kalah, maka Persib hanya tinggal mengalahkan Malut United malam nanti untuk mengunci Juara Liga 1  #BRILiga1 https://t.co/shiHy12L8a
+  Terproses    : semua suporter persib bandung pasti sedang memantau laga barito putera melawan dewa united saat ini karena jika dewa united raih hasil imbang apalagi kalah maka persib hanya tinggal mengalahkan malut united malam nanti untuk mengunci juara liga briliga
+----------------------------------------------------------------------------------------------------
+No. 92 (Indeks Asli: 3477)
+  Tweet Asli   : Half Time   Semen Padang FC 1 vs 0 Persib Bandung   #PersibDay #PERSIB https://t.co/RaFNuzBu9P
+  Terproses    : half time semen padang fc lawan persib bandung persibday persib
+----------------------------------------------------------------------------------------------------
+No. 93 (Indeks Asli: 676)
+  Tweet Asli   : Laga El Clasico Indonesia antara Persib Bandung vs Persija Jakarta berakhir dengan kemenangan tuan rumah.  Duel penuh gengsi ini juga turut diwarnai dua kartu merah masing-masing untuk Firza Andika dan Marc Klok.  Selamat, Maung Bandung!  Ayo vote nominee favorit kalian di 21 https://t.co/jxuS7kqAB4
+  Terproses    : laga el clasico indonesia antara persib bandung lawan persija jakarta berakhir dengan kemenangan tuan rumah duel penuh gengsi ini juga turut diwarnai dua kartu merah masingmasing untuk firza andika dan marc klok selamat maung bandung ayo vote nominee favorit kalian di
+----------------------------------------------------------------------------------------------------
+No. 94 (Indeks Asli: 2753)
+  Tweet Asli   : FT: Persis 0-1 Persib | Possessions: 49%-51% | Shots on Target: 5-6 | Fouls: 10-13  Tyronne Del Pino Bawa Maung bandung Rebut Puncak Klasemen BRI liga 1  #BolacomID #bldhen #BRILiga1 #Persis #Persib https://t.co/HGkdAcGpIi
+  Terproses    : ft persis persib possessions shots on target fouls tyronne del pino bawa maung bandung rebut puncak klasemen bri liga bolacomid bldhen briliga persis persib
+----------------------------------------------------------------------------------------------------
+No. 95 (Indeks Asli: 3331)
+  Tweet Asli   : PSS SLEMAN 1 - 2 PERSIB BANDUNG MANAHAN, 09/12/2024  ALE !!! https://t.co/CNVFx6TkX0
+  Terproses    : pss sleman persib bandung manahan ale
+----------------------------------------------------------------------------------------------------
+No. 96 (Indeks Asli: 2622)
+  Tweet Asli   : Persib Juara Liga 1995 &amp; 2024, jg Persik 2003
+  Terproses    : persib juara liga amp jg persik
+----------------------------------------------------------------------------------------------------
+No. 97 (Indeks Asli: 291)
+  Tweet Asli   : Tiba di stadion untuk menghadapi laga yang tertunda 💪  #PERSIBDAY #WeArePERSIB https://t.co/q1pfm9sZBa
+  Terproses    : tiba di stadion untuk menghadapi laga yang tertunda persibday wearepersib
+----------------------------------------------------------------------------------------------------
+No. 98 (Indeks Asli: 1242)
+  Tweet Asli   : Laga Dewa United vs Persib Bandung akan digelar Senin (19/8/2024) di Stadion Kapten I Wayan Dipta, Gianyar, Bali, pukul 19.00 WIB. #PersibDay https://t.co/1ZbrLroOvO
+  Terproses    : laga dewa united lawan persib bandung akan digelar senin di stadion kapten i wayan dipta gianyar bali pukul wib persibday
+----------------------------------------------------------------------------------------------------
+No. 99 (Indeks Asli: 1754)
+  Tweet Asli   : (3/3) 🇬🇦 Levy Madinda musim ini sudah mencetak 3 gol.   Hebatnya gelandang international asal Gabon tersebut melakukannya melalui 3 eksekusi free kick berbeda melawan Borneo (23/9), Persib (18/12) dan malam ini melawan PSS.  LEVY IS TRUE BALLER! ACCURATE!   🎯🏹✨ https://t.co/BAwYKiS9QY
+  Terproses    : levy madinda musim ini sudah mencetak gol hebatnya gelandang international asal gabon tersebut melakukannya melalui eksekusi free kick berbeda melawan borneo persib dan malam ini melawan pss levy is true baller accurate
+----------------------------------------------------------------------------------------------------
+No. 100 (Indeks Asli: 599)
+  Tweet Asli   : Hasil yang harus disyukuri di tengah keterbatasan yang ada. Good game #PERSIB fokus lagi untuk 6 laga tersisa ✊  #WeArePERSIB https://t.co/SaBIFipAec
+  Terproses    : hasil yang harus disyukuri di tengah keterbatasan yang ada good game persib fokus lagi untuk laga tersisa wearepersib
+----------------------------------------------------------------------------------------------------

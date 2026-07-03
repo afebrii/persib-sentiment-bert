@@ -35,6 +35,51 @@ SLANG_DICT = {
     "letoy": "lemah",
 }
 
+# 1. Filter kebisingan final (final_noise_keywords) sesuai docs/02_seleksi_data_revised.md
+final_noise_keywords = [
+    # tiket / promosi / giveaway
+    "tiket vip",
+    "tiket sudah bisa",
+    "tiket pertandingan",
+    "tiketnya",
+    "giveaway",
+    "pemenang",
+    "member",
+    "passport",
+    "voucher",
+    "promo",
+    "diskon",
+
+    # kompetisi luar Liga 1
+    "afc",
+    "acl",
+    "huanglong",
+    "semangatbirudiasia",
+    "champions league",
+    "liga champions",
+    "zhejiang",
+    "port fc",
+    "lion city",
+
+    # betting / taruhan
+    "odds",
+    "parlay",
+    "value bet",
+    "stake your predictions",
+
+    # historis / umum
+    "liga dunhill",
+    "mengenang",
+    "bangunan bersejarah",
+    "kisah cinta terlarang",
+    "freepalestine",
+    "nyinggung bobotoh"
+]
+
+def is_noise_final(text):
+    text = str(text).lower()
+    return any(keyword in text for keyword in final_noise_keywords)
+
 def clean_text(text):
     """
     4.3.1 Cleaning:
@@ -143,6 +188,28 @@ def main():
     # Jalankan preprocessing
     df_processed = preprocess_pipeline(df)
     
+    # Hapus data kosong setelah preprocessing hasil clean text
+    df_processed = df_processed.dropna(subset=["full_text_clean"])
+    df_processed = df_processed[df_processed["full_text_clean"].str.strip() != ""]
+    
+    # Terapkan filter final (noise) dari docs/02_seleksi_data_revised.md
+    df_processed = df_processed[~df_processed["full_text_clean"].apply(is_noise_final)]
+    
+    # Hapus data yang ada di berkas kandidat noise tambahan (jika ada)
+    noise_files = [
+        "docs/kandidat_noise_tweets_processed_7.csv",
+        "docs/kandidat_noise_tweets_processed_8.csv"
+    ]
+    for noise_path in noise_files:
+        if os.path.exists(noise_path):
+            print(f"Menghapus data noise dari {noise_path}...")
+            df_noise = pd.read_csv(noise_path)
+            noise_texts = set(df_noise['full_text'].dropna().str.strip())
+            df_processed = df_processed[~df_processed['full_text'].str.strip().isin(noise_texts)]
+        
+    # Hapus duplikat hasil text clean
+    df_processed = df_processed.drop_duplicates(subset=["full_text_clean"])
+    
     # Buat visualisasi perbandingan panjang teks
     generate_comparison_visual(df_processed)
     
@@ -152,7 +219,8 @@ def main():
     df_save = df_processed[save_cols]
     
     save_data(df_save, output_path)
-    print(f"Hasil preprocessing disimpan di: {output_path}")
+    df_save.to_csv("tweets_final_prelabeling.csv", index=False)
+    print(f"Hasil preprocessing disimpan di: {output_path} dan tweets_final_prelabeling.csv")
     
     # Tampilkan tabel transformasi untuk dicopy ke skripsi
     print("\n" + "=" * 100)
