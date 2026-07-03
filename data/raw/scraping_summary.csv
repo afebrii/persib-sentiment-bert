@@ -1,0 +1,101 @@
+﻿keyword,periode_awal,periode_akhir,filename,jumlah_tweet,status_code,waktu_detik
+Persib,2024-08-01,2024-10-31,persib_2024-08-01_to_2024-10-31.csv,112,0,210.95
+Persib,2024-11-01,2025-01-31,persib_2024-11-01_to_2025-01-31.csv,117,0,199.6
+Persib,2025-02-01,2025-03-31,persib_2025-02-01_to_2025-03-31.csv,97,0,227.56
+Persib,2025-04-01,2025-05-15,persib_2025-04-01_to_2025-05-15.csv,97,0,187.72
+Persib Bandung,2024-08-01,2024-10-31,persib_bandung_2024-08-01_to_2024-10-31.csv,19,0,133.07
+Persib Bandung,2024-11-01,2025-01-31,persib_bandung_2024-11-01_to_2025-01-31.csv,114,0,210.6
+Persib Bandung,2025-02-01,2025-03-31,persib_bandung_2025-02-01_to_2025-03-31.csv,99,0,216.0
+Persib Bandung,2025-04-01,2025-05-15,persib_bandung_2025-04-01_to_2025-05-15.csv,118,0,244.63
+Bobotoh,2024-08-01,2024-10-31,bobotoh_2024-08-01_to_2024-10-31.csv,85,0,184.45
+Bobotoh,2024-11-01,2025-01-31,bobotoh_2024-11-01_to_2025-01-31.csv,0,0,127.92
+Bobotoh,2025-02-01,2025-03-31,bobotoh_2025-02-01_to_2025-03-31.csv,112,0,219.26
+Bobotoh,2025-04-01,2025-05-15,bobotoh_2025-04-01_to_2025-05-15.csv,116,0,228.25
+Maung Bandung,2024-08-01,2024-10-31,maung_bandung_2024-08-01_to_2024-10-31.csv,110,0,193.9
+Maung Bandung,2024-11-01,2025-01-31,maung_bandung_2024-11-01_to_2025-01-31.csv,112,0,195.55
+Maung Bandung,2025-02-01,2025-03-31,maung_bandung_2025-02-01_to_2025-03-31.csv,109,0,204.93
+Maung Bandung,2025-04-01,2025-05-15,maung_bandung_2025-04-01_to_2025-05-15.csv,110,0,200.81
+#Persib,2024-08-01,2024-10-31,hashtag_persib_2024-08-01_to_2024-10-31.csv,123,0,384.42
+#Persib,2024-11-01,2025-01-31,hashtag_persib_2024-11-01_to_2025-01-31.csv,0,0,130.64
+#Persib,2025-02-01,2025-03-31,hashtag_persib_2025-02-01_to_2025-03-31.csv,0,0,128.84
+#Persib,2025-04-01,2025-05-15,hashtag_persib_2025-04-01_to_2025-05-15.csv,119,0,252.56
+#Bobotoh,2024-08-01,2024-10-31,hashtag_bobotoh_2024-08-01_to_2024-10-31.csv,41,0,223.77
+#Bobotoh,2024-11-01,2025-01-31,hashtag_bobotoh_2024-11-01_to_2025-01-31.csv,23,0,164.79
+#Bobotoh,2025-02-01,2025-03-31,hashtag_bobotoh_2025-02-01_to_2025-03-31.csv,11,0,246.1
+#Bobotoh,2025-04-01,2025-05-15,hashtag_bobotoh_2025-04-01_to_2025-05-15.csv,0,0,127.66
+#PersibDay,2024-08-01,2024-10-31,hashtag_persibday_2024-08-01_to_2024-10-31.csv,85,0,240.69
+#PersibDay,2024-11-01,2025-01-31,hashtag_persibday_2024-11-01_to_2025-01-31.csv,106,0,202.22
+#PersibDay,2025-02-01,2025-03-31,hashtag_persibday_2025-02-01_to_2025-03-31.csv,90,0,213.73
+#PersibDay,2025-04-01,2025-05-15,hashtag_persibday_2025-04-01_to_2025-05-15.csv,33,0,209.95
+#PersibJuara,2024-08-01,2024-10-31,hashtag_persibjuara_2024-08-01_to_2024-10-31.csv,0,0,128.85
+#PersibJuara,2024-11-01,2025-01-31,hashtag_persibjuara_2024-11-01_to_2025-01-31.csv,4,0,147.76
+#PersibJuara,2025-02-01,2025-03-31,hashtag_persibjuara_2025-02-01_to_2025-03-31.csv,2,0,148.6
+#PersibJuara,2025-04-01,2025-05-15,hashtag_persibjuara_2025-04-01_to_2025-05-15.csv,64,0,505.8
+Persib Persija,2024-08-01,2024-10-31,persib_persija_2024-08-01_to_2024-10-31.csv,0,0,128.3
+Persib Persija,2024-11-01,2025-01-31,persib_persija_2024-11-01_to_2025-01-31.csv,48,0,188.4
+Persib Persija,2025-02-01,2025-03-31,persib_persija_2025-02-01_to_2025-03-31.csv,101,0,264.27
+Persib Persija,2025-04-01,2025-05-15,persib_persija_2025-04-01_to_2025-05-15.csv,44,0,186.5
+Persib Persebaya,2024-08-01,2024-10-31,persib_persebaya_2024-08-01_to_2024-10-31.csv,102,0,202.08
+Persib Persebaya,2024-11-01,2025-01-31,persib_persebaya_2024-11-01_to_2025-01-31.csv,61,0,178.3
+Persib Persebaya,2025-02-01,2025-03-31,persib_persebaya_2025-02-01_to_2025-03-31.csv,104,0,212.33
+Persib Persebaya,2025-04-01,2025-05-15,persib_persebaya_2025-04-01_to_2025-05-15.csv,65,0,180.32
+Persib Arema,2024-08-01,2024-10-31,persib_arema_2024-08-01_to_2024-10-31.csv,80,0,182.12
+Persib Arema,2024-11-01,2025-01-31,persib_arema_2024-11-01_to_2025-01-31.csv,89,0,185.17
+Persib Arema,2025-02-01,2025-03-31,persib_arema_2025-02-01_to_2025-03-31.csv,31,0,162.56
+Persib Arema,2025-04-01,2025-05-15,persib_arema_2025-04-01_to_2025-05-15.csv,27,0,167.57
+Persib Bali United,2024-08-01,2024-10-31,persib_bali_united_2024-08-01_to_2024-10-31.csv,32,0,168.89
+Persib Bali United,2024-11-01,2025-01-31,persib_bali_united_2024-11-01_to_2025-01-31.csv,94,0,184.17
+Persib Bali United,2025-02-01,2025-03-31,persib_bali_united_2025-02-01_to_2025-03-31.csv,31,0,167.77
+Persib Bali United,2025-04-01,2025-05-15,persib_bali_united_2025-04-01_to_2025-05-15.csv,69,0,194.69
+Persib PSM,2024-08-01,2024-10-31,persib_psm_2024-08-01_to_2024-10-31.csv,56,0,178.32
+Persib PSM,2024-11-01,2025-01-31,persib_psm_2024-11-01_to_2025-01-31.csv,72,0,187.28
+Persib PSM,2025-02-01,2025-03-31,persib_psm_2025-02-01_to_2025-03-31.csv,97,0,194.52
+Persib PSM,2025-04-01,2025-05-15,persib_psm_2025-04-01_to_2025-05-15.csv,29,0,169.93
+Persib PSIS,2024-08-01,2024-10-31,persib_psis_2024-08-01_to_2024-10-31.csv,92,0,186.63
+Persib PSIS,2024-11-01,2025-01-31,persib_psis_2024-11-01_to_2025-01-31.csv,25,0,166.85
+Persib PSIS,2025-02-01,2025-03-31,persib_psis_2025-02-01_to_2025-03-31.csv,67,0,185.78
+Persib PSIS,2025-04-01,2025-05-15,persib_psis_2025-04-01_to_2025-05-15.csv,30,0,171.16
+Persib Persik,2024-08-01,2024-10-31,persib_persik_2024-08-01_to_2024-10-31.csv,82,0,185.52
+Persib Persik,2024-11-01,2025-01-31,persib_persik_2024-11-01_to_2025-01-31.csv,12,0,157.94
+Persib Persik,2025-02-01,2025-03-31,persib_persik_2025-02-01_to_2025-03-31.csv,110,0,201.84
+Persib Persik,2025-04-01,2025-05-15,persib_persik_2025-04-01_to_2025-05-15.csv,67,0,198.97
+Persib Persis,2024-08-01,2024-10-31,persib_persis_2024-08-01_to_2024-10-31.csv,41,0,175.19
+Persib Persis,2024-11-01,2025-01-31,persib_persis_2024-11-01_to_2025-01-31.csv,62,0,192.64
+Persib Persis,2025-02-01,2025-03-31,persib_persis_2025-02-01_to_2025-03-31.csv,30,0,178.32
+Persib Persis,2025-04-01,2025-05-15,persib_persis_2025-04-01_to_2025-05-15.csv,46,0,190.81
+Persib Dewa United,2024-08-01,2024-10-31,persib_dewa_united_2024-08-01_to_2024-10-31.csv,86,0,183.67
+Persib Dewa United,2024-11-01,2025-01-31,persib_dewa_united_2024-11-01_to_2025-01-31.csv,98,0,193.14
+Persib Dewa United,2025-02-01,2025-03-31,persib_dewa_united_2025-02-01_to_2025-03-31.csv,95,0,183.94
+Persib Dewa United,2025-04-01,2025-05-15,persib_dewa_united_2025-04-01_to_2025-05-15.csv,45,0,186.99
+Persib Borneo,2024-08-01,2024-10-31,persib_borneo_2024-08-01_to_2024-10-31.csv,60,0,181.18
+Persib Borneo,2024-11-01,2025-01-31,persib_borneo_2024-11-01_to_2025-01-31.csv,74,0,187.34
+Persib Borneo,2025-02-01,2025-03-31,persib_borneo_2025-02-01_to_2025-03-31.csv,37,0,194.37
+Persib Borneo,2025-04-01,2025-05-15,persib_borneo_2025-04-01_to_2025-05-15.csv,64,0,195.48
+Persib Barito,2024-08-01,2024-10-31,persib_barito_2024-08-01_to_2024-10-31.csv,21,0,159.98
+Persib Barito,2024-11-01,2025-01-31,persib_barito_2024-11-01_to_2025-01-31.csv,98,0,228.05
+Persib Barito,2025-02-01,2025-03-31,persib_barito_2025-02-01_to_2025-03-31.csv,13,0,162.29
+Persib Barito,2025-04-01,2025-05-15,persib_barito_2025-04-01_to_2025-05-15.csv,85,0,222.47
+Persib Madura,2024-08-01,2024-10-31,persib_madura_2024-08-01_to_2024-10-31.csv,95,0,196.46
+Persib Madura,2024-11-01,2025-01-31,persib_madura_2024-11-01_to_2025-01-31.csv,28,0,181.73
+Persib Madura,2025-02-01,2025-03-31,persib_madura_2025-02-01_to_2025-03-31.csv,91,0,202.48
+Persib Madura,2025-04-01,2025-05-15,persib_madura_2025-04-01_to_2025-05-15.csv,25,0,172.76
+Persib Persita,2024-08-01,2024-10-31,persib_persita_2024-08-01_to_2024-10-31.csv,5,0,162.85
+Persib Persita,2024-11-01,2025-01-31,persib_persita_2024-11-01_to_2025-01-31.csv,100,0,204.4
+Persib Persita,2025-02-01,2025-03-31,persib_persita_2025-02-01_to_2025-03-31.csv,9,0,167.21
+Persib Persita,2025-04-01,2025-05-15,persib_persita_2025-04-01_to_2025-05-15.csv,34,0,179.98
+Persib Semen Padang,2024-08-01,2024-10-31,persib_semen_padang_2024-08-01_to_2024-10-31.csv,37,0,208.82
+Persib Semen Padang,2024-11-01,2025-01-31,persib_semen_padang_2024-11-01_to_2025-01-31.csv,93,0,191.99
+Persib Semen Padang,2025-02-01,2025-03-31,persib_semen_padang_2025-02-01_to_2025-03-31.csv,98,0,201.15
+Persib Semen Padang,2025-04-01,2025-05-15,persib_semen_padang_2025-04-01_to_2025-05-15.csv,15,0,181.3
+Persib PSBS,2024-08-01,2024-10-31,persib_psbs_2024-08-01_to_2024-10-31.csv,87,0,211.32
+Persib PSBS,2024-11-01,2025-01-31,persib_psbs_2024-11-01_to_2025-01-31.csv,83,0,202.31
+Persib PSBS,2025-02-01,2025-03-31,persib_psbs_2025-02-01_to_2025-03-31.csv,22,0,178.07
+Persib PSBS,2025-04-01,2025-05-15,persib_psbs_2025-04-01_to_2025-05-15.csv,16,0,166.45
+Persib Malut United,2024-08-01,2024-10-31,persib_malut_united_2024-08-01_to_2024-10-31.csv,12,0,201.81
+Persib Malut United,2024-11-01,2025-01-31,persib_malut_united_2024-11-01_to_2025-01-31.csv,71,0,231.12
+Persib Malut United,2025-02-01,2025-03-31,persib_malut_united_2025-02-01_to_2025-03-31.csv,3,0,167.26
+Persib Malut United,2025-04-01,2025-05-15,persib_malut_united_2025-04-01_to_2025-05-15.csv,72,0,204.04
+Persib PSS,2024-08-01,2024-10-31,persib_pss_2024-08-01_to_2024-10-31.csv,43,0,189.39
+Persib PSS,2024-11-01,2025-01-31,persib_pss_2024-11-01_to_2025-01-31.csv,91,0,210.03
+Persib PSS,2025-02-01,2025-03-31,persib_pss_2025-02-01_to_2025-03-31.csv,24,0,187.48
+Persib PSS,2025-04-01,2025-05-15,persib_pss_2025-04-01_to_2025-05-15.csv,0,0,65.26

@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Environment variables (Contains sensitive Twitter Auth Token)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoint
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
