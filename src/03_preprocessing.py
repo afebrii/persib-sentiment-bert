@@ -1,74 +1,65 @@
 import os
 import re
+import sys
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 from tqdm import tqdm
-from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
-from Sastrawi.StopWordRemover.StopWordRemoverFactory import StopWordRemoverFactory
 from utils import load_data, save_data, ensure_dir
+
+# Set encoding terminal to UTF-8
+sys.stdout.reconfigure(encoding='utf-8')
 
 # Aktifkan progres bar pandas
 tqdm.pandas()
 
-# Inisialisasi Sastrawi
-print("Menginisialisasi Sastrawi Stemmer dan Stopword Remover...")
-stemmer_factory = StemmerFactory()
-stemmer = stemmer_factory.create_stemmer()
-
-stopword_factory = StopWordRemoverFactory()
-stopword_remover = stopword_factory.create_stop_word_remover()
-
-# Kamus normalisasi kata tidak baku (slang)
+# Kamus normalisasi kata tidak baku (slang) sesuai docs/03_preprocessing.md
 SLANG_DICT = {
     "gk": "tidak",
     "gak": "tidak",
     "ga": "tidak",
-    "gajelas": "tidak jelas",
+    "yg": "yang",
+    "bgt": "banget",
+    "bgtt": "banget",
+    "sm": "sama",
+    "dr": "dari",
     "udh": "sudah",
     "udah": "sudah",
     "dgn": "dengan",
-    "yg": "yang",
     "emang": "memang",
     "kalo": "kalau",
     "pas": "saat",
     "vs": "lawan",
     "tp": "tapi",
-    "bgt": "banget",
+    "gajelas": "tidak jelas",
     "letoy": "lemah",
-    "mainnya": "bermain",
-    "main": "bermain",
-    "menang": "menang",
-    "kalah": "kalah"
 }
 
 def clean_text(text):
     """
-    1. Cleaning: menghapus URL, mention, hashtag, emoji, HTML tag, tanda baca, karakter khusus.
-    2. Case folding: mengubah ke lowercase.
+    4.3.1 Cleaning:
+    - Menghapus URL
+    - Menghapus mention
+    - Menghapus hashtag (menghilangkan simbol @ dan # namun mempertahankan kata)
+    - Menghapus emoji, karakter khusus, tanda baca, dan angka
+    - Menghapus spasi berlebih
     """
     if not isinstance(text, str):
         return ""
     
-    # Case Folding
-    text = text.lower()
-    
     # Hapus URL
     text = re.sub(r'https?://\S+|www\.\S+', '', text)
     
-    # Hapus Mention (@username)
+    # Menghapus mention (nama akun yang diawali @)
     text = re.sub(r'@\w+', '', text)
     
-    # Hapus Hashtag (#tag)
-    text = re.sub(r'#\w+', '', text)
+    # Menghapus hashtag (hanya simbol # yang dihapus)
+    text = text.replace("#", "")
     
-    # Hapus HTML Tag
-    text = re.sub(r'<.*?>', '', text)
+    # Hapus tag simulasi tambahan [Simulasi #...] jika ada
+    text = re.sub(r'\[simulasi\s*\d+\]', '', text, flags=re.IGNORECASE)
     
-    # Hapus tag simulasi tambahan [Simulasi #...]
-    text = re.sub(r'\[simulasi\s*#\d+\]', '', text)
-    
-    # Hapus karakter khusus, angka, emoji, dan tanda baca (hanya sisakan huruf dan spasi)
+    # Hapus karakter khusus, angka, emoji, dan tanda baca (hanya sisakan huruf alfabet dan spasi)
     text = re.sub(r'[^a-zA-Z\s]', '', text)
     
     # Hapus spasi berlebih
@@ -76,38 +67,33 @@ def clean_text(text):
     
     return text
 
+def case_fold_text(text):
+    """
+    4.3.2 Case Folding:
+    Mengubah semua huruf menjadi lowercase.
+    """
+    return text.lower()
+
 def normalize_text(text):
     """
-    Mengubah kata tidak baku menjadi kata baku berdasarkan kamus slang.
+    4.3.3 Normalization:
+    Mengubah kata tidak baku menjadi kata baku menggunakan kamus slang.
     """
     words = text.split()
     normalized_words = [SLANG_DICT.get(w, w) for w in words]
     return " ".join(normalized_words)
 
-def remove_stopwords_sastrawi(text):
-    """
-    Menghapus kata-kata stopword menggunakan Sastrawi.
-    """
-    return stopword_remover.remove(text)
-
-def stem_text_sastrawi(text):
-    """
-    Stemming teks menggunakan Sastrawi Stemmer.
-    """
-    return stemmer.stem(text)
-
 def preprocess_pipeline(df):
-    print("Memulai proses cleaning & case folding...")
+    print("Memulai tahapan preprocessing data...")
+    
+    print("1. Tahap Cleaning...")
     df['cleaned_text'] = df['full_text'].progress_apply(clean_text)
     
-    print("Memulai proses normalisasi slang...")
-    df['normalized_text'] = df['cleaned_text'].progress_apply(normalize_text)
+    print("2. Tahap Case Folding...")
+    df['case_folded_text'] = df['cleaned_text'].progress_apply(case_fold_text)
     
-    print("Memulai proses stopword removal...")
-    df['stopword_removed'] = df['normalized_text'].progress_apply(remove_stopwords_sastrawi)
-    
-    print("Memulai proses stemming Sastrawi (ini memerlukan waktu beberapa saat)...")
-    df['processed_text'] = df['stopword_removed'].progress_apply(stem_text_sastrawi)
+    print("3. Tahap Normalization...")
+    df['full_text_clean'] = df['case_folded_text'].progress_apply(normalize_text)
     
     return df
 
@@ -120,7 +106,7 @@ def generate_comparison_visual(df):
     
     # Hitung panjang karakter
     df['len_before'] = df['full_text'].str.len()
-    df['len_after'] = df['processed_text'].str.len()
+    df['len_after'] = df['full_text_clean'].str.len()
     
     # Plot histogram panjang sebelum preprocessing
     plt.subplot(1, 2, 1)
@@ -141,13 +127,17 @@ def generate_comparison_visual(df):
     ensure_dir(chart_path)
     plt.savefig(chart_path, dpi=300)
     plt.close()
-    print(f"Visualisasi perbandingan disimpan di {chart_path}")
+    print(f"Visualisasi perbandingan disimpan di: {chart_path}")
 
 def main():
     input_path = "data/raw/tweets_selected.csv"
     output_path = "data/processed/tweets_processed.csv"
     
-    print(f"Membaca data terseleksi dari {input_path}...")
+    if not os.path.exists(input_path):
+        print(f"File input tidak ditemukan: {input_path}")
+        return
+        
+    print(f"Membaca dataset terseleksi dari {input_path}...")
     df = load_data(input_path)
     
     # Jalankan preprocessing
@@ -157,11 +147,27 @@ def main():
     generate_comparison_visual(df_processed)
     
     # Simpan hasil preprocessing
-    # Bersihkan kolom temporal yang digunakan untuk visualisasi panjang teks sebelum menyimpan
-    save_cols = ['created_at', 'username', 'full_text', 'processed_text']
+    # Menyertakan kolom-kolom transformasi agar mudah disalin untuk laporan Bab 4 skripsi
+    save_cols = ['created_at', 'username', 'full_text', 'cleaned_text', 'case_folded_text', 'full_text_clean']
     df_save = df_processed[save_cols]
     
     save_data(df_save, output_path)
+    print(f"Hasil preprocessing disimpan di: {output_path}")
+    
+    # Tampilkan tabel transformasi untuk dicopy ke skripsi
+    print("\n" + "=" * 100)
+    print(f"{'TABEL TRANSFORMASI PREPROCESSING (CONTOH SKRIPSI)':^100}")
+    print("=" * 100)
+    samples = df_save.head(5)
+    for idx, row in samples.iterrows():
+        print(f"Contoh {idx+1}:")
+        # Ganti baris baru (\n) menjadi spasi agar tampilan terminal lebih rapi
+        original = str(row['full_text']).replace('\n', ' ').strip()
+        print(f"  Tweet Asli   : {original}")
+        print(f"  Cleaning     : {row['cleaned_text']}")
+        print(f"  Case Folding : {row['case_folded_text']}")
+        print(f"  Normalization: {row['full_text_clean']}")
+        print("-" * 100)
 
 if __name__ == "__main__":
     main()
