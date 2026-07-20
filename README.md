@@ -1,6 +1,6 @@
-# Persib Sentiment BERT
+# Persib Sentiment Preprocessing
 
-Proyek analisis sentimen terkait Persib menggunakan model BERT.
+Proyek pengumpulan (scraping), seleksi data, dan preprocessing data opini publik terkait Persib Bandung dari media sosial X (Twitter).
 
 ## Struktur Folder
 
@@ -8,22 +8,15 @@ Proyek analisis sentimen terkait Persib menggunakan model BERT.
 persib-sentiment-bert/
 │
 ├── data/
-│   ├── raw/          # Data mentah sebelum diproses
-│   ├── labeled/      # Data yang telah diberi label
-│   ├── processed/    # Data setelah preprocessing
-│   └── final/        # Data final siap pakai untuk pemodelan
+│   ├── raw/          # Data mentah hasil scraping & seleksi data
+│   └── processed/    # Data setelah preprocessing
 │
-├── models/           # Tempat menyimpan checkpoint dan model BERT
-│
-├── outputs/          # Hasil keluaran dari model/analisis
-│   ├── confusion_matrix/
-│   ├── grafik/
-│   ├── prediction/
-│   └── report/
+├── outputs/          # Hasil keluaran grafik/visualisasi
+│   └── grafik/       # Perbandingan preprocessing & wordcloud keseluruhan
 │
 ├── src/              # Kode sumber program (.py)
 │
-├── notebooks/        # Jupyter Notebook untuk analisis eksperimental
+├── notebooks/        # Jupyter Notebook (jika diperlukan)
 │
 ├── requirements.txt  # Daftar dependensi library Python
 ├── README.md         # Dokumentasi proyek

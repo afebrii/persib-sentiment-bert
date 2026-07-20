@@ -1,5 +1,5 @@
 def main():
-    print("Persib Sentiment BERT Project Initialized.")
+    print("Persib Sentiment Preprocessing Project Initialized.")
 
 if __name__ == "__main__":
     main()
